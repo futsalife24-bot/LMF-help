@@ -143,6 +143,41 @@
       border-color: var(--accent-gold);
     }
 
+    /* ===== 表示タブ（すべて／お気に入り） ===== */
+    .view-tabs {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .view-tab {
+      flex: 1;
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      background: var(--bg-input);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+    }
+    .view-tab.active {
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      border-color: var(--accent-gold);
+    }
+
+    /* お気に入りボタン */
+    .fav-btn {
+      background: none;
+      border: none;
+      font-size: 15px;
+      line-height: 1;
+      padding: 4px 2px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
     /* ===== 検索エリア ===== */
     .search-area {
       display: flex;
@@ -432,6 +467,10 @@
         <button class="search-clear" id="searchClear" onclick="clearSearch()">✕</button>
       </div>
     </div>
+    <div class="view-tabs">
+      <button class="view-tab active" id="tabAll" onclick="setView('all')">すべて</button>
+      <button class="view-tab" id="tabFavs" onclick="setView('favs')">🤍 お気に入り<span id="favCount"></span></button>
+    </div>
   </header>
 
   <!-- ===== メイン ===== -->
@@ -678,6 +717,47 @@
     // ===================================================
     let currentTheme = 'light';
 
+    // ===================================================
+    // お気に入り（localStorageに保存）
+    // ===================================================
+    const FAV_KEY = 'lmfHelpFavorites';
+    let favorites = [];
+    try { favorites = JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); } catch (e) { favorites = []; }
+    if (!Array.isArray(favorites)) favorites = [];
+    let currentView = 'all';
+
+    function saveFavorites() {
+      try { localStorage.setItem(FAV_KEY, JSON.stringify(favorites)); } catch (e) {}
+      updateFavCount();
+    }
+
+    function isFav(id) { return favorites.includes(id); }
+
+    function updateFavCount() {
+      const el = document.getElementById('favCount');
+      if (el) el.textContent = favorites.length > 0 ? ` (${favorites.length})` : '';
+    }
+
+    function toggleFav(event, id) {
+      event.stopPropagation();
+      if (isFav(id)) favorites = favorites.filter(f => f !== id);
+      else favorites.push(id);
+      saveFavorites();
+      if (currentView === 'favs') { onSearch(); return; }
+      document.querySelectorAll(`.fav-btn[data-fav="${id}"]`).forEach(btn => {
+        const on = isFav(id);
+        btn.textContent = on ? '❤️' : '🤍';
+        btn.classList.toggle('active', on);
+      });
+    }
+
+    function setView(view) {
+      currentView = view;
+      document.getElementById('tabAll').classList.toggle('active', view === 'all');
+      document.getElementById('tabFavs').classList.toggle('active', view === 'favs');
+      onSearch();
+    }
+
     // ファイル名から日付を取得して最終更新日を表示
     (function() {
       const fallback = '2026/05/24';
@@ -705,9 +785,13 @@
 
       const keywords = raw.trim().split(/\s+/).filter(k => k.length > 0);
 
+      const base = currentView === 'favs'
+        ? HELP_DATA.filter(item => isFav(item.id))
+        : HELP_DATA;
+
       const filtered = keywords.length === 0
-        ? HELP_DATA
-        : HELP_DATA.filter(item => keywords.every(k => matchItem(item, k)));
+        ? base
+        : base.filter(item => keywords.every(k => matchItem(item, k)));
 
       renderResults(filtered, keywords);
     }
@@ -767,6 +851,16 @@
         return;
       }
 
+      if (data.length === 0 && currentView === 'favs' && favorites.length === 0) {
+        infoEl.innerHTML = '';
+        container.innerHTML = `
+          <div class="empty-state">
+            <div class="icon">🤍</div>
+            <p>お気に入りはまだありません。<br>各項目の 🤍 を押すと、ここに集まります。</p>
+          </div>`;
+        return;
+      }
+
       if (data.length === 0) {
         infoEl.innerHTML = '該当なし';
         container.innerHTML = `
@@ -795,8 +889,8 @@
         const items = grouped[cat];
         if (!items || items.length === 0) return;
 
-        // 検索中は大分類を自動展開
-        const catOpen = keywords.length > 0 ? 'open' : '';
+        // 検索中とお気に入り表示中は大分類を自動展開
+        const catOpen = (keywords.length > 0 || currentView === 'favs') ? 'open' : '';
 
         html += `
           <div class="category-section ${catOpen}">
@@ -813,6 +907,7 @@
               <div class="sub-category-item ${isOpen}" onclick="toggleItem(this)">
                 <div class="sub-category-header">
                   <div class="sub-category-name">${highlight(item.sub, keywords)}</div>
+                  <button class="fav-btn ${isFav(item.id) ? 'active' : ''}" data-fav="${item.id}" onclick="toggleFav(event, '${item.id}')" aria-label="お気に入り">${isFav(item.id) ? '❤️' : '🤍'}</button>
                   <span class="sub-category-toggle">▼</span>
                 </div>
                 <div class="sub-category-desc">${highlight(item.desc, keywords)}</div>
@@ -841,6 +936,7 @@
     // ===================================================
     // 初期表示
     // ===================================================
+    updateFavCount();
     onSearch();
   </script>
 </body>
