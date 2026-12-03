@@ -1,1361 +1,1361 @@
 {
- "version": 1,
- "site_commit": "5ab99f7",
- "note": "game_new: latest in-game list scan result (true = New badge shown). synced: site desc confirmed equal to in-game text at last read. null = not yet checked.",
- "content_updated": "2026-12-03",
- "last_checked": "2026-12-03",
- "items": {
-  "iku_001": {
-   "category": "育成",
-   "sub": "モンスターの育成",
-   "desc_hash": "77578d697e18",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_002": {
-   "category": "育成",
-   "sub": "伝授モンスター",
-   "desc_hash": "6dbcc992b280",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_003": {
-   "category": "育成",
-   "sub": "伝授相性",
-   "desc_hash": "c539b97d7838",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_004": {
-   "category": "育成",
-   "sub": "秘伝",
-   "desc_hash": "d02be74f2276",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_005": {
-   "category": "育成",
-   "sub": "ノーブル秘伝とロード秘伝",
-   "desc_hash": "416480214c4d",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_006": {
-   "category": "育成",
-   "sub": "ノーブル秘伝",
-   "desc_hash": "686cab3d839f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_007": {
-   "category": "育成",
-   "sub": "ロード秘伝",
-   "desc_hash": "896dd1ba2e16",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_008": {
-   "category": "育成",
-   "sub": "アシストカード編成",
-   "desc_hash": "5e9d2d7fe873",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_009": {
-   "category": "育成",
-   "sub": "賞金ランク",
-   "desc_hash": "ded960f33a76",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_010": {
-   "category": "育成",
-   "sub": "厩舎イベント",
-   "desc_hash": "c245d52422a6",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_011": {
-   "category": "育成",
-   "sub": "能力",
-   "desc_hash": "df510fa066f1",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_012": {
-   "category": "育成",
-   "sub": "能力の種類",
-   "desc_hash": "7c2c4da9c92f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_013": {
-   "category": "育成",
-   "sub": "能力Ptの入手方法",
-   "desc_hash": "cce1abc1dcfb",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_014": {
-   "category": "育成",
-   "sub": "ひらめきLv",
-   "desc_hash": "9d98999f94eb",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_015": {
-   "category": "育成",
-   "sub": "トレーニング",
-   "desc_hash": "497907a7e0c7",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_016": {
-   "category": "育成",
-   "sub": "EXトレーニング",
-   "desc_hash": "292290b07f23",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_017": {
-   "category": "育成",
-   "sub": "トレーニングのリザルト",
-   "desc_hash": "883264fd7cbd",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_018": {
-   "category": "育成",
-   "sub": "休養",
-   "desc_hash": "14c3f263a000",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_019": {
-   "category": "育成",
-   "sub": "診療所",
-   "desc_hash": "58f267bcedeb",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_020": {
-   "category": "育成",
-   "sub": "あそぶ",
-   "desc_hash": "da2d246513fd",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_021": {
-   "category": "育成",
-   "sub": "修行",
-   "desc_hash": "b249e2b5d8df",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_022": {
-   "category": "育成",
-   "sub": "大会",
-   "desc_hash": "1dd4929aa320",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_023": {
-   "category": "育成",
-   "sub": "大会形式",
-   "desc_hash": "6ed8c8ee024c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_024": {
-   "category": "育成",
-   "sub": "地形適性",
-   "desc_hash": "56ffd796ca90",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_025": {
-   "category": "育成",
-   "sub": "大会の予約",
-   "desc_hash": "e92df910d2a5",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_026": {
-   "category": "育成",
-   "sub": "メニュー",
-   "desc_hash": "586d2eabc621",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_027": {
-   "category": "育成",
-   "sub": "IMaチャンピオンズクラシック",
-   "desc_hash": "b16b0e657808",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_028": {
-   "category": "育成",
-   "sub": "IMaレジェンドファイナル",
-   "desc_hash": "13aadf24181b",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_029": {
-   "category": "育成",
-   "sub": "成長のピークについて",
-   "desc_hash": "24133224bddf",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_030": {
-   "category": "育成",
-   "sub": "育成完了",
-   "desc_hash": "517f62842794",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_031": {
-   "category": "育成",
-   "sub": "オーラ",
-   "desc_hash": "c84a2f61e55c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_032": {
-   "category": "育成",
-   "sub": "モン類",
-   "desc_hash": "93d075c44c11",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_033": {
-   "category": "育成",
-   "sub": "おまかせ編成",
-   "desc_hash": "91f2eff396d0",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_034": {
-   "category": "育成",
-   "sub": "おまかせ育成",
-   "desc_hash": "e883b4ebdeec",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_035": {
-   "category": "育成",
-   "sub": "ノラモン",
-   "desc_hash": "1669f1dec167",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_036": {
-   "category": "育成",
-   "sub": "ノラモン注意報",
-   "desc_hash": "f26880b309a7",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_037": {
-   "category": "育成",
-   "sub": "ボスモン",
-   "desc_hash": "a0fd8b79546c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_038": {
-   "category": "育成",
-   "sub": "強化修行",
-   "desc_hash": "df94e6b90e45",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_039": {
-   "category": "育成",
-   "sub": "超修行",
-   "desc_hash": "efcfaa5f1a0d",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_040": {
-   "category": "育成",
-   "sub": "陣営選択",
-   "desc_hash": "34a36feb671f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_041": {
-   "category": "育成",
-   "sub": "基礎ステータス変換",
-   "desc_hash": "8336078706f2",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "iku_042": {
-   "category": "育成",
-   "sub": "持ち込みアイテム",
-   "desc_hash": "db20a8684e0c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "mb_001": {
-   "category": "モンスターバトル",
-   "sub": "バトルのルール",
-   "desc_hash": "654396d5b618",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_002": {
-   "category": "モンスターバトル",
-   "sub": "バトルの操作タイプ",
-   "desc_hash": "fbbaaa769260",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_003": {
-   "category": "モンスターバトル",
-   "sub": "バトル操作方法",
-   "desc_hash": "35173235f43e",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_004": {
-   "category": "モンスターバトル",
-   "sub": "ガッツ",
-   "desc_hash": "b747ff55b089",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_005": {
-   "category": "モンスターバトル",
-   "sub": "命中率",
-   "desc_hash": "5a285a5b526f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_006": {
-   "category": "モンスターバトル",
-   "sub": "ライフ",
-   "desc_hash": "4a44d8fad7b5",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_007": {
-   "category": "モンスターバトル",
-   "sub": "能力",
-   "desc_hash": "df510fa066f1",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_008": {
-   "category": "モンスターバトル",
-   "sub": "能力の種類",
-   "desc_hash": "7c2c4da9c92f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_009": {
-   "category": "モンスターバトル",
-   "sub": "状態変化",
-   "desc_hash": "83a3989bb02f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_010": {
-   "category": "モンスターバトル",
-   "sub": "戦術",
-   "desc_hash": "fe923f72f435",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_011": {
-   "category": "モンスターバトル",
-   "sub": "オーラ",
-   "desc_hash": "11fbb2631a5c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mb_012": {
-   "category": "モンスターバトル",
-   "sub": "相性効果",
-   "desc_hash": "d2d3238a4c72",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_001": {
-   "category": "モンスター",
-   "sub": "モンスター",
-   "desc_hash": "6fc22b940eb3",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_002": {
-   "category": "モンスター",
-   "sub": "モンスターのレアリティ",
-   "desc_hash": "387a97d96b4c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_003": {
-   "category": "モンスター",
-   "sub": "モンスターの基礎ステータス",
-   "desc_hash": "724e764f100d",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_004": {
-   "category": "モンスター",
-   "sub": "基礎ステータス以外のパラメータ",
-   "desc_hash": "1e2a2e98fa2c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_005": {
-   "category": "モンスター",
-   "sub": "育成中のパラメータ",
-   "desc_hash": "365f1b8cab8f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_006": {
-   "category": "モンスター",
-   "sub": "ツワモン",
-   "desc_hash": "f7f49de4b78d",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_007": {
-   "category": "モンスター",
-   "sub": "マスターモンスター",
-   "desc_hash": "5865c3375174",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_008": {
-   "category": "モンスター",
-   "sub": "才能昇格",
-   "desc_hash": "73c5767d0480",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_009": {
-   "category": "モンスター",
-   "sub": "潜在能力解放",
-   "desc_hash": "e535fc516740",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_010": {
-   "category": "モンスター",
-   "sub": "潜在能力開眼",
-   "desc_hash": "25e72d026f65",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_011": {
-   "category": "モンスター",
-   "sub": "ハート",
-   "desc_hash": "b2a711e01259",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_012": {
-   "category": "モンスター",
-   "sub": "ハート売却",
-   "desc_hash": "27f268bbc2b9",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_013": {
-   "category": "モンスター",
-   "sub": "プシュケー",
-   "desc_hash": "f64b2784f6b7",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_014": {
-   "category": "モンスター",
-   "sub": "素質強化",
-   "desc_hash": "0cd24c5bcc3f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_015": {
-   "category": "モンスター",
-   "sub": "モンスターアクセサリ",
-   "desc_hash": "69baf01d25b7",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_016": {
-   "category": "モンスター",
-   "sub": "技",
-   "desc_hash": "d687bf912ec5",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_017": {
-   "category": "モンスター",
-   "sub": "技図鑑",
-   "desc_hash": "e63a0c82e2c5",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_018": {
-   "category": "モンスター",
-   "sub": "モンスター図鑑",
-   "desc_hash": "1c2c512af866",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_019": {
-   "category": "モンスター",
-   "sub": "血統",
-   "desc_hash": "c44aa05eeacc",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_020": {
-   "category": "モンスター",
-   "sub": "モンスター詳細",
-   "desc_hash": "058b2f24a882",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_021": {
-   "category": "モンスター",
-   "sub": "ならびかえ",
-   "desc_hash": "d2fe0a14dabb",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_022": {
-   "category": "モンスター",
-   "sub": "ランク5技・ランク6技",
-   "desc_hash": "8a859ce615ca",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_023": {
-   "category": "モンスター",
-   "sub": "ノーブルモンスター",
-   "desc_hash": "5ae1a7c6ead1",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "mon_024": {
-   "category": "モンスター",
-   "sub": "ロードモンスター",
-   "desc_hash": "246d2239e808",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ac_001": {
-   "category": "アシストカード",
-   "sub": "（中分類）",
-   "desc_hash": "b5c5cf8bcd6f",
-   "game_new": null,
-   "synced": null,
-   "last_scan": null
-  },
-  "ac_002": {
-   "category": "アシストカード",
-   "sub": "MR",
-   "desc_hash": "6aee5b5e618e",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ac_003": {
-   "category": "アシストカード",
-   "sub": "カードタイプ「英雄」",
-   "desc_hash": "37dd8cd077cd",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ac_004": {
-   "category": "アシストカード",
-   "sub": "カードタイプ「友人」",
-   "desc_hash": "3b17123265da",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ac_005": {
-   "category": "アシストカード",
-   "sub": "カードタイプ「ライバル」",
-   "desc_hash": "2cf1d7ae0712",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ac_015": {
-   "category": "アシストカード",
-   "sub": "カードタイプ「師匠」",
-   "desc_hash": "7c8cd39024fb",
-   "game_new": false,
-   "synced": true,
-   "last_scan": "2026-12-03"
-  },
-  "ac_006": {
-   "category": "アシストカード",
-   "sub": "アシスト基礎効果",
-   "desc_hash": "667352d2c3bd",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ac_007": {
-   "category": "アシストカード",
-   "sub": "アシスト効果",
-   "desc_hash": "f7f4ddafaad9",
-   "game_new": true,
-   "synced": true,
-   "last_scan": "2026-12-03"
-  },
-  "ac_008": {
-   "category": "アシストカード",
-   "sub": "アシスト効果（オーラ）",
-   "desc_hash": "4f79110657e1",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ac_016": {
-   "category": "アシストカード",
-   "sub": "アシスト効果（血統/血統オーラ）",
-   "desc_hash": "96ff70adeda4",
-   "game_new": false,
-   "synced": true,
-   "last_scan": "2026-12-03"
-  },
-  "ac_009": {
-   "category": "アシストカード",
-   "sub": "アシスト効果（モン類）",
-   "desc_hash": "10bfb855b0a0",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "ac_010": {
-   "category": "アシストカード",
-   "sub": "アシスト効果の重複について",
-   "desc_hash": "6a0de1990f59",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "ac_011": {
-   "category": "アシストカード",
-   "sub": "アクセサリ付きアシストカード",
-   "desc_hash": "2373f6becb6c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "ac_012": {
-   "category": "アシストカード",
-   "sub": "アシストカードLv強化",
-   "desc_hash": "248f9851d51b",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "ac_013": {
-   "category": "アシストカード",
-   "sub": "アシストカード上限解放",
-   "desc_hash": "057a85715a13",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "ac_014": {
-   "category": "アシストカード",
-   "sub": "ならびかえ",
-   "desc_hash": "d2fe0a14dabb",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-02"
-  },
-  "home_001": {
-   "category": "ホーム",
-   "sub": "ホームとは",
-   "desc_hash": "18de7741713b",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_002": {
-   "category": "ホーム",
-   "sub": "表示モンスター設定",
-   "desc_hash": "8100ef27e2f8",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_003": {
-   "category": "ホーム",
-   "sub": "AP",
-   "desc_hash": "6979dbc749ae",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_004": {
-   "category": "ホーム",
-   "sub": "ブリーダーズコイン",
-   "desc_hash": "c1449f60fc72",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_005": {
-   "category": "ホーム",
-   "sub": "お知らせ",
-   "desc_hash": "b76183f30f25",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_006": {
-   "category": "ホーム",
-   "sub": "ブリーダーパス",
-   "desc_hash": "84c700b33957",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_007": {
-   "category": "ホーム",
-   "sub": "ギフト",
-   "desc_hash": "ce95059e7e41",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_008": {
-   "category": "ホーム",
-   "sub": "ミッション",
-   "desc_hash": "9695d67359ae",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_009": {
-   "category": "ホーム",
-   "sub": "チャレンジミッション",
-   "desc_hash": "d6daffe9f640",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_010": {
-   "category": "ホーム",
-   "sub": "カードミッション",
-   "desc_hash": "a4ffd3c39cd4",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_011": {
-   "category": "ホーム",
-   "sub": "交換所",
-   "desc_hash": "89c25b223ed3",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_012": {
-   "category": "ホーム",
-   "sub": "強化編成",
-   "desc_hash": "e9e2572f4b83",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_013": {
-   "category": "ホーム",
-   "sub": "育成の書",
-   "desc_hash": "3efdf775c87c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_014": {
-   "category": "ホーム",
-   "sub": "バトル画面",
-   "desc_hash": "338d35560085",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_015": {
-   "category": "ホーム",
-   "sub": "遠征",
-   "desc_hash": "628b8a4f4e25",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_016": {
-   "category": "ホーム",
-   "sub": "遠征の即時帰還について",
-   "desc_hash": "d1cff20318c4",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_017": {
-   "category": "ホーム",
-   "sub": "再生",
-   "desc_hash": "1225504ad20c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_018": {
-   "category": "ホーム",
-   "sub": "ガチャ",
-   "desc_hash": "6a444cc4064a",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_019": {
-   "category": "ホーム",
-   "sub": "ファーム",
-   "desc_hash": "1953fb37dd2a",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_020": {
-   "category": "ホーム",
-   "sub": "エサやり",
-   "desc_hash": "167d9b7994c6",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_021": {
-   "category": "ホーム",
-   "sub": "さすらい商店",
-   "desc_hash": "9b5e3062bfcc",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "home_022": {
-   "category": "ホーム",
-   "sub": "売却キャンペーン",
-   "desc_hash": "1eadae6095d5",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_001": {
-   "category": "バトル",
-   "sub": "バトル",
-   "desc_hash": "b0b59b5c6685",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_002": {
-   "category": "バトル",
-   "sub": "ブリーダー対抗戦",
-   "desc_hash": "e98d27b1596e",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_003": {
-   "category": "バトル",
-   "sub": "ブリーダー対抗戦消化機能",
-   "desc_hash": "33b9770a5a56",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_004": {
-   "category": "バトル",
-   "sub": "チーム編成",
-   "desc_hash": "eee6a5335e73",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_005": {
-   "category": "バトル",
-   "sub": "開催地",
-   "desc_hash": "fbed1285db5e",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_006": {
-   "category": "バトル",
-   "sub": "階級",
-   "desc_hash": "c8e10628a0d8",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_007": {
-   "category": "バトル",
-   "sub": "シーズンボーナス",
-   "desc_hash": "7a713a249b51",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_008": {
-   "category": "バトル",
-   "sub": "アリーナメダル交換所",
-   "desc_hash": "238a6e1a2387",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_009": {
-   "category": "バトル",
-   "sub": "デイリーコロシアム",
-   "desc_hash": "c5e066262c0b",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_010": {
-   "category": "バトル",
-   "sub": "ブリーダーズカップ",
-   "desc_hash": "634445307c0a",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_011": {
-   "category": "バトル",
-   "sub": "メモリーズカップ",
-   "desc_hash": "2b50dbdc4f70",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_012": {
-   "category": "バトル",
-   "sub": "デュエルカップ",
-   "desc_hash": "632d3b57114b",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_013": {
-   "category": "バトル",
-   "sub": "ナゲセン",
-   "desc_hash": "600f90652cd7",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_014": {
-   "category": "バトル",
-   "sub": "シールド",
-   "desc_hash": "ae92b10c2a34",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_015": {
-   "category": "バトル",
-   "sub": "必中と完全回避",
-   "desc_hash": "01dc3b7630ef",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_016": {
-   "category": "バトル",
-   "sub": "特殊与ダメージ上昇/特殊与ダメ上昇",
-   "desc_hash": "5499b1929d5f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_017": {
-   "category": "バトル",
-   "sub": "シールド破壊",
-   "desc_hash": "649eb5a9ef7f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_026": {
-   "category": "バトル",
-   "sub": "シールド阻害",
-   "desc_hash": "427ee57f6292",
-   "game_new": false,
-   "synced": true,
-   "last_scan": "2026-12-03"
-  },
-  "bat_018": {
-   "category": "バトル",
-   "sub": "ブロック",
-   "desc_hash": "e8950392df4c",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_027": {
-   "category": "バトル",
-   "sub": "ダメージ軽減無視",
-   "desc_hash": "f8677719b2d8",
-   "game_new": true,
-   "synced": true,
-   "last_scan": "2026-12-03"
-  },
-  "bat_019": {
-   "category": "バトル",
-   "sub": "与ダメージ・被ダメージ",
-   "desc_hash": "703eb9a8ea78",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_028": {
-   "category": "バトル",
-   "sub": "条件",
-   "desc_hash": "762a3e737205",
-   "game_new": false,
-   "synced": true,
-   "last_scan": "2026-12-03"
-  },
-  "bat_021": {
-   "category": "バトル",
-   "sub": "能力解除",
-   "desc_hash": "66759b75a7a5",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_022": {
-   "category": "バトル",
-   "sub": "継続ダメージ",
-   "desc_hash": "a643bdaefd40",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_029": {
-   "category": "バトル",
-   "sub": "ガッツ消費量のカウントについて",
-   "desc_hash": "73c39e74f86a",
-   "game_new": false,
-   "synced": true,
-   "last_scan": "2026-12-03"
-  },
-  "bat_030": {
-   "category": "バトル",
-   "sub": "バトル能力の判定順について",
-   "desc_hash": "2a09f27ff05b",
-   "game_new": true,
-   "synced": true,
-   "last_scan": "2026-12-03"
-  },
-  "bat_023": {
-   "category": "バトル",
-   "sub": "バフ",
-   "desc_hash": "6f9d55c68afb",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_024": {
-   "category": "バトル",
-   "sub": "デバフ",
-   "desc_hash": "0ec46443fb68",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "bat_025": {
-   "category": "バトル",
-   "sub": "フリーマッチ",
-   "desc_hash": "615bc9413ec9",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ev_001": {
-   "category": "イベント",
-   "sub": "モンスターグランプリ",
-   "desc_hash": "c1f4d35a41c9",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ev_002": {
-   "category": "イベント",
-   "sub": "グランドスラム",
-   "desc_hash": "d043e081363f",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ev_003": {
-   "category": "イベント",
-   "sub": "売却イベント",
-   "desc_hash": "1a995d5dc905",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ev_004": {
-   "category": "イベント",
-   "sub": "ロードオブマスターズ",
-   "desc_hash": "a768905d5680",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ev_005": {
-   "category": "イベント",
-   "sub": "ロードオブマスターズ：戦術カード",
-   "desc_hash": "41636c945a9e",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ev_006": {
-   "category": "イベント",
-   "sub": "ストーリーイベント",
-   "desc_hash": "2bbc09b8368d",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ev_007": {
-   "category": "イベント",
-   "sub": "ソロモンクエスト",
-   "desc_hash": "231bab285256",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "ev_008": {
-   "category": "イベント",
-   "sub": "ロードオブレジェンズ",
-   "desc_hash": "54dfdb1e138b",
-   "game_new": false,
-   "synced": true,
-   "last_scan": "2026-12-03"
-  },
-  "ev_009": {
-   "category": "イベント",
-   "sub": "ロードオブレジェンズ：戦術カード",
-   "desc_hash": "6dede7991022",
-   "game_new": false,
-   "synced": true,
-   "last_scan": "2026-12-03"
-  },
-  "re_001": {
-   "category": "再生",
-   "sub": "モンスター再生",
-   "desc_hash": "372be54c0f90",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "re_002": {
-   "category": "再生",
-   "sub": "ガチャ",
-   "desc_hash": "6a444cc4064a",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "re_003": {
-   "category": "再生",
-   "sub": "モンスターズメダル",
-   "desc_hash": "01cc156fc4fd",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "re_004": {
-   "category": "再生",
-   "sub": "ハートメダル",
-   "desc_hash": "edd0ece28615",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_001": {
-   "category": "メニュー",
-   "sub": "もちもの",
-   "desc_hash": "5fcccd051eb7",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_002": {
-   "category": "メニュー",
-   "sub": "プロフィール",
-   "desc_hash": "ffa75c5e5665",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_003": {
-   "category": "メニュー",
-   "sub": "トロフィー",
-   "desc_hash": "50e686f646cd",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_004": {
-   "category": "メニュー",
-   "sub": "フレンド",
-   "desc_hash": "3810703ffb36",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_005": {
-   "category": "メニュー",
-   "sub": "オプション",
-   "desc_hash": "d929f60ba5a6",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_006": {
-   "category": "メニュー",
-   "sub": "ダイヤ購入",
-   "desc_hash": "ed56e3cbf8ce",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_007": {
-   "category": "メニュー",
-   "sub": "LINEでログイン",
-   "desc_hash": "f6fdf543bac0",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_008": {
-   "category": "メニュー",
-   "sub": "LINEの友だち招待",
-   "desc_hash": "81e5b5c22d82",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_009": {
-   "category": "メニュー",
-   "sub": "ヘルプ",
-   "desc_hash": "2d5425cfc604",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_010": {
-   "category": "メニュー",
-   "sub": "タイトルへ",
-   "desc_hash": "fbeee2dfa931",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
-  },
-  "menu_011": {
-   "category": "メニュー",
-   "sub": "ゲストアカウントのデータ引継ぎ",
-   "desc_hash": "826948584943",
-   "game_new": false,
-   "synced": null,
-   "last_scan": "2026-12-03"
+  "version": 1,
+  "site_commit": "5ab99f7",
+  "note": "game_new: latest in-game list scan result (true = New badge shown). synced: site desc confirmed equal to in-game text at last read. null = not yet checked.",
+  "content_updated": "2026-12-03",
+  "last_checked": "2026-12-03",
+  "items": {
+    "iku_001": {
+      "category": "育成",
+      "sub": "モンスターの育成",
+      "desc_hash": "7f27f4d69e5c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_002": {
+      "category": "育成",
+      "sub": "伝授モンスター",
+      "desc_hash": "6dbcc992b280",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_003": {
+      "category": "育成",
+      "sub": "伝授相性",
+      "desc_hash": "c539b97d7838",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_004": {
+      "category": "育成",
+      "sub": "秘伝",
+      "desc_hash": "d02be74f2276",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_005": {
+      "category": "育成",
+      "sub": "ノーブル秘伝とロード秘伝",
+      "desc_hash": "416480214c4d",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_006": {
+      "category": "育成",
+      "sub": "ノーブル秘伝",
+      "desc_hash": "686cab3d839f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_007": {
+      "category": "育成",
+      "sub": "ロード秘伝",
+      "desc_hash": "896dd1ba2e16",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_008": {
+      "category": "育成",
+      "sub": "アシストカード編成",
+      "desc_hash": "5e9d2d7fe873",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_009": {
+      "category": "育成",
+      "sub": "賞金ランク",
+      "desc_hash": "ded960f33a76",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_010": {
+      "category": "育成",
+      "sub": "厩舎イベント",
+      "desc_hash": "c245d52422a6",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_011": {
+      "category": "育成",
+      "sub": "能力",
+      "desc_hash": "df510fa066f1",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_012": {
+      "category": "育成",
+      "sub": "能力の種類",
+      "desc_hash": "7c2c4da9c92f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_013": {
+      "category": "育成",
+      "sub": "能力Ptの入手方法",
+      "desc_hash": "cce1abc1dcfb",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_014": {
+      "category": "育成",
+      "sub": "ひらめきLv",
+      "desc_hash": "9d98999f94eb",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_015": {
+      "category": "育成",
+      "sub": "トレーニング",
+      "desc_hash": "497907a7e0c7",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_016": {
+      "category": "育成",
+      "sub": "EXトレーニング",
+      "desc_hash": "292290b07f23",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_017": {
+      "category": "育成",
+      "sub": "トレーニングのリザルト",
+      "desc_hash": "883264fd7cbd",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_018": {
+      "category": "育成",
+      "sub": "休養",
+      "desc_hash": "14c3f263a000",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_019": {
+      "category": "育成",
+      "sub": "診療所",
+      "desc_hash": "58f267bcedeb",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_020": {
+      "category": "育成",
+      "sub": "あそぶ",
+      "desc_hash": "da2d246513fd",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_021": {
+      "category": "育成",
+      "sub": "修行",
+      "desc_hash": "b249e2b5d8df",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_022": {
+      "category": "育成",
+      "sub": "大会",
+      "desc_hash": "1dd4929aa320",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_023": {
+      "category": "育成",
+      "sub": "大会形式",
+      "desc_hash": "2cadd3411929",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_024": {
+      "category": "育成",
+      "sub": "地形適性",
+      "desc_hash": "56ffd796ca90",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_025": {
+      "category": "育成",
+      "sub": "大会の予約",
+      "desc_hash": "e92df910d2a5",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_026": {
+      "category": "育成",
+      "sub": "メニュー",
+      "desc_hash": "586d2eabc621",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_027": {
+      "category": "育成",
+      "sub": "IMaチャンピオンズクラシック",
+      "desc_hash": "b16b0e657808",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_028": {
+      "category": "育成",
+      "sub": "IMaレジェンドファイナル",
+      "desc_hash": "13aadf24181b",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_029": {
+      "category": "育成",
+      "sub": "成長のピークについて",
+      "desc_hash": "24133224bddf",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_030": {
+      "category": "育成",
+      "sub": "育成完了",
+      "desc_hash": "517f62842794",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_031": {
+      "category": "育成",
+      "sub": "オーラ",
+      "desc_hash": "c84a2f61e55c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_032": {
+      "category": "育成",
+      "sub": "モン類",
+      "desc_hash": "93d075c44c11",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_033": {
+      "category": "育成",
+      "sub": "おまかせ編成",
+      "desc_hash": "91f2eff396d0",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_034": {
+      "category": "育成",
+      "sub": "おまかせ育成",
+      "desc_hash": "5e953ee3d10b",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_035": {
+      "category": "育成",
+      "sub": "ノラモン",
+      "desc_hash": "1669f1dec167",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_036": {
+      "category": "育成",
+      "sub": "ノラモン注意報",
+      "desc_hash": "f26880b309a7",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_037": {
+      "category": "育成",
+      "sub": "ボスモン",
+      "desc_hash": "a0fd8b79546c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_038": {
+      "category": "育成",
+      "sub": "強化修行",
+      "desc_hash": "df94e6b90e45",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_039": {
+      "category": "育成",
+      "sub": "超修行",
+      "desc_hash": "efcfaa5f1a0d",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_040": {
+      "category": "育成",
+      "sub": "陣営選択",
+      "desc_hash": "34a36feb671f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_041": {
+      "category": "育成",
+      "sub": "基礎ステータス変換",
+      "desc_hash": "4980f92b4f5f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "iku_042": {
+      "category": "育成",
+      "sub": "持ち込みアイテム",
+      "desc_hash": "6239492c7bc6",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_001": {
+      "category": "モンスターバトル",
+      "sub": "バトルのルール",
+      "desc_hash": "654396d5b618",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_002": {
+      "category": "モンスターバトル",
+      "sub": "バトルの操作タイプ",
+      "desc_hash": "fbbaaa769260",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_003": {
+      "category": "モンスターバトル",
+      "sub": "バトル操作方法",
+      "desc_hash": "35173235f43e",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_004": {
+      "category": "モンスターバトル",
+      "sub": "ガッツ",
+      "desc_hash": "b747ff55b089",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_005": {
+      "category": "モンスターバトル",
+      "sub": "命中率",
+      "desc_hash": "5a285a5b526f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_006": {
+      "category": "モンスターバトル",
+      "sub": "ライフ",
+      "desc_hash": "4a44d8fad7b5",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_007": {
+      "category": "モンスターバトル",
+      "sub": "能力",
+      "desc_hash": "df510fa066f1",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_008": {
+      "category": "モンスターバトル",
+      "sub": "能力の種類",
+      "desc_hash": "7c2c4da9c92f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_009": {
+      "category": "モンスターバトル",
+      "sub": "状態変化",
+      "desc_hash": "83a3989bb02f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_010": {
+      "category": "モンスターバトル",
+      "sub": "戦術",
+      "desc_hash": "fe923f72f435",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_011": {
+      "category": "モンスターバトル",
+      "sub": "オーラ",
+      "desc_hash": "11fbb2631a5c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mb_012": {
+      "category": "モンスターバトル",
+      "sub": "相性効果",
+      "desc_hash": "d2d3238a4c72",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_001": {
+      "category": "モンスター",
+      "sub": "モンスター",
+      "desc_hash": "6fc22b940eb3",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_002": {
+      "category": "モンスター",
+      "sub": "モンスターのレアリティ",
+      "desc_hash": "387a97d96b4c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_003": {
+      "category": "モンスター",
+      "sub": "モンスターの基礎ステータス",
+      "desc_hash": "724e764f100d",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_004": {
+      "category": "モンスター",
+      "sub": "基礎ステータス以外のパラメータ",
+      "desc_hash": "1e2a2e98fa2c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_005": {
+      "category": "モンスター",
+      "sub": "育成中のパラメータ",
+      "desc_hash": "365f1b8cab8f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_006": {
+      "category": "モンスター",
+      "sub": "ツワモン",
+      "desc_hash": "f7f49de4b78d",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_007": {
+      "category": "モンスター",
+      "sub": "マスターモンスター",
+      "desc_hash": "5865c3375174",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_008": {
+      "category": "モンスター",
+      "sub": "才能昇格",
+      "desc_hash": "73c5767d0480",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_009": {
+      "category": "モンスター",
+      "sub": "潜在能力解放",
+      "desc_hash": "e535fc516740",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_010": {
+      "category": "モンスター",
+      "sub": "潜在能力開眼",
+      "desc_hash": "25e72d026f65",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_011": {
+      "category": "モンスター",
+      "sub": "ハート",
+      "desc_hash": "b2a711e01259",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_012": {
+      "category": "モンスター",
+      "sub": "ハート売却",
+      "desc_hash": "27f268bbc2b9",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_013": {
+      "category": "モンスター",
+      "sub": "プシュケー",
+      "desc_hash": "f64b2784f6b7",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_014": {
+      "category": "モンスター",
+      "sub": "素質強化",
+      "desc_hash": "0cd24c5bcc3f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_015": {
+      "category": "モンスター",
+      "sub": "モンスターアクセサリ",
+      "desc_hash": "69baf01d25b7",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_016": {
+      "category": "モンスター",
+      "sub": "技",
+      "desc_hash": "1e67da14d2df",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_017": {
+      "category": "モンスター",
+      "sub": "技図鑑",
+      "desc_hash": "e63a0c82e2c5",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_018": {
+      "category": "モンスター",
+      "sub": "モンスター図鑑",
+      "desc_hash": "1c2c512af866",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_019": {
+      "category": "モンスター",
+      "sub": "血統",
+      "desc_hash": "c44aa05eeacc",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_020": {
+      "category": "モンスター",
+      "sub": "モンスター詳細",
+      "desc_hash": "058b2f24a882",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_021": {
+      "category": "モンスター",
+      "sub": "ならびかえ",
+      "desc_hash": "d2fe0a14dabb",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_022": {
+      "category": "モンスター",
+      "sub": "ランク5技・ランク6技",
+      "desc_hash": "8a859ce615ca",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_023": {
+      "category": "モンスター",
+      "sub": "ノーブルモンスター",
+      "desc_hash": "5ae1a7c6ead1",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "mon_024": {
+      "category": "モンスター",
+      "sub": "ロードモンスター",
+      "desc_hash": "246d2239e808",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_001": {
+      "category": "アシストカード",
+      "sub": "（中分類）",
+      "desc_hash": "b5c5cf8bcd6f",
+      "game_new": null,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_002": {
+      "category": "アシストカード",
+      "sub": "MR",
+      "desc_hash": "bfdbb431f512",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_003": {
+      "category": "アシストカード",
+      "sub": "カードタイプ「英雄」",
+      "desc_hash": "37dd8cd077cd",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_004": {
+      "category": "アシストカード",
+      "sub": "カードタイプ「友人」",
+      "desc_hash": "35b5425db2ca",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_005": {
+      "category": "アシストカード",
+      "sub": "カードタイプ「ライバル」",
+      "desc_hash": "18719cfef31b",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_015": {
+      "category": "アシストカード",
+      "sub": "カードタイプ「師匠」",
+      "desc_hash": "7c8cd39024fb",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_006": {
+      "category": "アシストカード",
+      "sub": "アシスト基礎効果",
+      "desc_hash": "46ea62ca6147",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_007": {
+      "category": "アシストカード",
+      "sub": "アシスト効果",
+      "desc_hash": "f7f4ddafaad9",
+      "game_new": true,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_008": {
+      "category": "アシストカード",
+      "sub": "アシスト効果（オーラ）",
+      "desc_hash": "9da80b699123",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_016": {
+      "category": "アシストカード",
+      "sub": "アシスト効果（血統/血統オーラ）",
+      "desc_hash": "96ff70adeda4",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_009": {
+      "category": "アシストカード",
+      "sub": "アシスト効果（モン類）",
+      "desc_hash": "f3966aa9b675",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_010": {
+      "category": "アシストカード",
+      "sub": "アシスト効果の重複について",
+      "desc_hash": "6e62cd4fabf6",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_011": {
+      "category": "アシストカード",
+      "sub": "アクセサリ付きアシストカード",
+      "desc_hash": "2373f6becb6c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_012": {
+      "category": "アシストカード",
+      "sub": "アシストカードLv強化",
+      "desc_hash": "248f9851d51b",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_013": {
+      "category": "アシストカード",
+      "sub": "アシストカード上限解放",
+      "desc_hash": "fcce669a2e53",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ac_014": {
+      "category": "アシストカード",
+      "sub": "ならびかえ",
+      "desc_hash": "d2fe0a14dabb",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_001": {
+      "category": "ホーム",
+      "sub": "ホームとは",
+      "desc_hash": "18de7741713b",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_002": {
+      "category": "ホーム",
+      "sub": "表示モンスター設定",
+      "desc_hash": "8100ef27e2f8",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_003": {
+      "category": "ホーム",
+      "sub": "AP",
+      "desc_hash": "6979dbc749ae",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_004": {
+      "category": "ホーム",
+      "sub": "ブリーダーズコイン",
+      "desc_hash": "c1449f60fc72",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_005": {
+      "category": "ホーム",
+      "sub": "お知らせ",
+      "desc_hash": "b76183f30f25",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_006": {
+      "category": "ホーム",
+      "sub": "ブリーダーパス",
+      "desc_hash": "84c700b33957",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_007": {
+      "category": "ホーム",
+      "sub": "ギフト",
+      "desc_hash": "ce95059e7e41",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_008": {
+      "category": "ホーム",
+      "sub": "ミッション",
+      "desc_hash": "9695d67359ae",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_009": {
+      "category": "ホーム",
+      "sub": "チャレンジミッション",
+      "desc_hash": "d6daffe9f640",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_010": {
+      "category": "ホーム",
+      "sub": "カードミッション",
+      "desc_hash": "a4ffd3c39cd4",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_011": {
+      "category": "ホーム",
+      "sub": "交換所",
+      "desc_hash": "89c25b223ed3",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_012": {
+      "category": "ホーム",
+      "sub": "強化編成",
+      "desc_hash": "e9e2572f4b83",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_013": {
+      "category": "ホーム",
+      "sub": "育成の書",
+      "desc_hash": "3efdf775c87c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_014": {
+      "category": "ホーム",
+      "sub": "バトル画面",
+      "desc_hash": "338d35560085",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_015": {
+      "category": "ホーム",
+      "sub": "遠征",
+      "desc_hash": "628b8a4f4e25",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_016": {
+      "category": "ホーム",
+      "sub": "遠征の即時帰還について",
+      "desc_hash": "d1cff20318c4",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_017": {
+      "category": "ホーム",
+      "sub": "再生",
+      "desc_hash": "1225504ad20c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_018": {
+      "category": "ホーム",
+      "sub": "ガチャ",
+      "desc_hash": "6a444cc4064a",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_019": {
+      "category": "ホーム",
+      "sub": "ファーム",
+      "desc_hash": "1953fb37dd2a",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_020": {
+      "category": "ホーム",
+      "sub": "エサやり",
+      "desc_hash": "1260232581bc",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_021": {
+      "category": "ホーム",
+      "sub": "さすらい商店",
+      "desc_hash": "9b5e3062bfcc",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "home_022": {
+      "category": "ホーム",
+      "sub": "売却キャンペーン",
+      "desc_hash": "1eadae6095d5",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_001": {
+      "category": "バトル",
+      "sub": "バトル",
+      "desc_hash": "b0b59b5c6685",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_002": {
+      "category": "バトル",
+      "sub": "ブリーダー対抗戦",
+      "desc_hash": "41eeee1c7d25",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_003": {
+      "category": "バトル",
+      "sub": "ブリーダー対抗戦消化機能",
+      "desc_hash": "33b9770a5a56",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_004": {
+      "category": "バトル",
+      "sub": "チーム編成",
+      "desc_hash": "eee6a5335e73",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_005": {
+      "category": "バトル",
+      "sub": "開催地",
+      "desc_hash": "fbed1285db5e",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_006": {
+      "category": "バトル",
+      "sub": "階級",
+      "desc_hash": "0479a9a289ae",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_007": {
+      "category": "バトル",
+      "sub": "シーズンボーナス",
+      "desc_hash": "7a713a249b51",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_008": {
+      "category": "バトル",
+      "sub": "アリーナメダル交換所",
+      "desc_hash": "238a6e1a2387",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_009": {
+      "category": "バトル",
+      "sub": "デイリーコロシアム",
+      "desc_hash": "c5e066262c0b",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_010": {
+      "category": "バトル",
+      "sub": "ブリーダーズカップ",
+      "desc_hash": "634445307c0a",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_011": {
+      "category": "バトル",
+      "sub": "メモリーズカップ",
+      "desc_hash": "2b50dbdc4f70",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_012": {
+      "category": "バトル",
+      "sub": "デュエルカップ",
+      "desc_hash": "632d3b57114b",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_013": {
+      "category": "バトル",
+      "sub": "ナゲセン",
+      "desc_hash": "600f90652cd7",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_014": {
+      "category": "バトル",
+      "sub": "シールド",
+      "desc_hash": "ae92b10c2a34",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_015": {
+      "category": "バトル",
+      "sub": "必中と完全回避",
+      "desc_hash": "01dc3b7630ef",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_016": {
+      "category": "バトル",
+      "sub": "特殊与ダメージ上昇/特殊与ダメ上昇",
+      "desc_hash": "5499b1929d5f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_017": {
+      "category": "バトル",
+      "sub": "シールド破壊",
+      "desc_hash": "649eb5a9ef7f",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_026": {
+      "category": "バトル",
+      "sub": "シールド阻害",
+      "desc_hash": "427ee57f6292",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_018": {
+      "category": "バトル",
+      "sub": "ブロック",
+      "desc_hash": "e8950392df4c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_027": {
+      "category": "バトル",
+      "sub": "ダメージ軽減無視",
+      "desc_hash": "f8677719b2d8",
+      "game_new": true,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_019": {
+      "category": "バトル",
+      "sub": "与ダメージ・被ダメージ",
+      "desc_hash": "703eb9a8ea78",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_028": {
+      "category": "バトル",
+      "sub": "条件",
+      "desc_hash": "762a3e737205",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_021": {
+      "category": "バトル",
+      "sub": "能力解除",
+      "desc_hash": "66759b75a7a5",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_022": {
+      "category": "バトル",
+      "sub": "継続ダメージ",
+      "desc_hash": "a643bdaefd40",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_029": {
+      "category": "バトル",
+      "sub": "ガッツ消費量のカウントについて",
+      "desc_hash": "73c39e74f86a",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_030": {
+      "category": "バトル",
+      "sub": "バトル能力の判定順について",
+      "desc_hash": "2a09f27ff05b",
+      "game_new": true,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_023": {
+      "category": "バトル",
+      "sub": "バフ",
+      "desc_hash": "bfda0ed1e134",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_024": {
+      "category": "バトル",
+      "sub": "デバフ",
+      "desc_hash": "3d898d180f0c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "bat_025": {
+      "category": "バトル",
+      "sub": "フリーマッチ",
+      "desc_hash": "615bc9413ec9",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ev_001": {
+      "category": "イベント",
+      "sub": "モンスターグランプリ",
+      "desc_hash": "c1f4d35a41c9",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ev_002": {
+      "category": "イベント",
+      "sub": "グランドスラム",
+      "desc_hash": "7ed48480c768",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ev_003": {
+      "category": "イベント",
+      "sub": "売却イベント",
+      "desc_hash": "1a995d5dc905",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ev_004": {
+      "category": "イベント",
+      "sub": "ロードオブマスターズ",
+      "desc_hash": "24521aa4f70c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ev_005": {
+      "category": "イベント",
+      "sub": "ロードオブマスターズ：戦術カード",
+      "desc_hash": "7a6ac32fd071",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ev_006": {
+      "category": "イベント",
+      "sub": "ストーリーイベント",
+      "desc_hash": "2bbc09b8368d",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ev_007": {
+      "category": "イベント",
+      "sub": "ソロモンクエスト",
+      "desc_hash": "178d2bbee7c7",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ev_008": {
+      "category": "イベント",
+      "sub": "ロードオブレジェンズ",
+      "desc_hash": "54dfdb1e138b",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "ev_009": {
+      "category": "イベント",
+      "sub": "ロードオブレジェンズ：戦術カード",
+      "desc_hash": "6dede7991022",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "re_001": {
+      "category": "再生",
+      "sub": "モンスター再生",
+      "desc_hash": "372be54c0f90",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "re_002": {
+      "category": "再生",
+      "sub": "ガチャ",
+      "desc_hash": "6a444cc4064a",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "re_003": {
+      "category": "再生",
+      "sub": "モンスターズメダル",
+      "desc_hash": "01cc156fc4fd",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "re_004": {
+      "category": "再生",
+      "sub": "ハートメダル",
+      "desc_hash": "edd0ece28615",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_001": {
+      "category": "メニュー",
+      "sub": "もちもの",
+      "desc_hash": "5fcccd051eb7",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_002": {
+      "category": "メニュー",
+      "sub": "プロフィール",
+      "desc_hash": "36db2602349c",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_003": {
+      "category": "メニュー",
+      "sub": "トロフィー",
+      "desc_hash": "50e686f646cd",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_004": {
+      "category": "メニュー",
+      "sub": "フレンド",
+      "desc_hash": "3810703ffb36",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_005": {
+      "category": "メニュー",
+      "sub": "オプション",
+      "desc_hash": "d929f60ba5a6",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_006": {
+      "category": "メニュー",
+      "sub": "ダイヤ購入",
+      "desc_hash": "ed56e3cbf8ce",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_007": {
+      "category": "メニュー",
+      "sub": "LINEでログイン",
+      "desc_hash": "f6fdf543bac0",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_008": {
+      "category": "メニュー",
+      "sub": "LINEの友だち招待",
+      "desc_hash": "81e5b5c22d82",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_009": {
+      "category": "メニュー",
+      "sub": "ヘルプ",
+      "desc_hash": "2d5425cfc604",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_010": {
+      "category": "メニュー",
+      "sub": "タイトルへ",
+      "desc_hash": "fbeee2dfa931",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    },
+    "menu_011": {
+      "category": "メニュー",
+      "sub": "ゲストアカウントのデータ引継ぎ",
+      "desc_hash": "826948584943",
+      "game_new": false,
+      "synced": true,
+      "last_scan": "2026-12-03"
+    }
   }
- }
 }
