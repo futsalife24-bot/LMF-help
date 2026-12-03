@@ -91,6 +91,127 @@
       --shadow-card:   0 4px 16px rgba(90,60,20,0.12);
     }
 
+    /* カードテーマ（案4：カラフルカード） */
+    [data-theme="cards"] {
+      --bg-primary:    #faf4e8;
+      --bg-secondary:  #6a8eae;
+      --bg-card:       #ffffff;
+      --bg-input:      #ffffff;
+      --border-color:  #e0d0b4;
+
+      --accent-gold:   #e07856;
+      --accent-gold2:  #c95f3e;
+      --accent-warm:   #7fb069;
+      --on-accent:     #ffffff;
+
+      --text-primary:  #33302a;
+      --text-secondary:#6b6252;
+      --text-muted:    #a08b6d;
+
+      --tag-bg:        #f6d8a8;
+      --tag-text:      #7a4a12;
+
+      --logo-color:    #ffffff;
+
+      --shadow:        0 2px 8px rgba(120,90,40,0.12);
+      --shadow-card:   0 4px 16px rgba(120,90,40,0.10);
+
+      --radius-sm:     10px;
+      --radius-md:     16px;
+      --radius-lg:     20px;
+    }
+
+    /* レトロテーマ（案7：レトロ説明書風） */
+    [data-theme="retro"] {
+      --bg-primary:    #f2e8cf;
+      --bg-secondary:  #e8d9ae;
+      --bg-card:       #fbf5df;
+      --bg-input:      #fffdf0;
+      --border-color:  #3a3226;
+
+      --accent-gold:   #d43a2f;
+      --accent-gold2:  #b02a20;
+      --accent-warm:   #c78f0a;
+      --on-accent:     #fff8e0;
+
+      --text-primary:  #2b2419;
+      --text-secondary:#5c5142;
+      --text-muted:    #8a7a5c;
+
+      --tag-bg:        #2f5da8;
+      --tag-text:      #ffffff;
+
+      --logo-color:    #d43a2f;
+
+      --shadow:        0 2px 0 rgba(58,50,38,0.35);
+      --shadow-card:   0 3px 0 rgba(58,50,38,0.25);
+
+      --radius-sm:     2px;
+      --radius-md:     4px;
+      --radius-lg:     6px;
+    }
+    [data-theme="retro"] .category-header { border-left-width: 6px; }
+    [data-theme="retro"] .search-input { border-width: 2.5px; }
+    [data-theme="retro"] .sub-category { border-width: 2px; }
+
+    /* 雑誌テーマ（案8：エディトリアル） */
+    [data-theme="magazine"] {
+      --bg-primary:    #ffffff;
+      --bg-secondary:  #ffffff;
+      --bg-card:       #ffffff;
+      --bg-input:      #ffffff;
+      --border-color:  #111111;
+
+      --accent-gold:   #e8442e;
+      --accent-gold2:  #c93321;
+      --accent-warm:   #111111;
+      --on-accent:     #ffffff;
+
+      --text-primary:  #111111;
+      --text-secondary:#444444;
+      --text-muted:    #888888;
+
+      --tag-bg:        #111111;
+      --tag-text:      #ffffff;
+
+      --logo-color:    #111111;
+
+      --shadow:        0 1px 0 rgba(0,0,0,0.9);
+      --shadow-card:   0 1px 0 rgba(0,0,0,0.9);
+
+      --radius-sm:     0px;
+      --radius-md:     0px;
+      --radius-lg:     0px;
+    }
+
+    /* ネオンテーマ（案9：ゲーミングHUD） */
+    [data-theme="neon"] {
+      --bg-primary:    #04090c;
+      --bg-secondary:  #071318;
+      --bg-card:       #08161c;
+      --bg-input:      #061014;
+      --border-color:  #175263;
+
+      --accent-gold:   #2fd8e0;
+      --accent-gold2:  #25aeb6;
+      --accent-warm:   #b7e34d;
+      --on-accent:     #03252a;
+
+      --text-primary:  #dff6f7;
+      --text-secondary:#9fd4d8;
+      --text-muted:    #5d8a90;
+
+      --tag-bg:        #0b2e26;
+      --tag-text:      #b7e34d;
+
+      --shadow:        0 2px 12px rgba(47,216,224,0.15);
+      --shadow-card:   0 4px 20px rgba(47,216,224,0.12);
+
+      --radius-sm:     2px;
+      --radius-md:     3px;
+      --radius-lg:     4px;
+    }
+
     /* ===== リセット & ベース ===== */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -501,6 +622,10 @@
         <button class="theme-btn" data-theme-btn="main" onclick="setTheme('main')">メイン</button>
         <button class="theme-btn" data-theme-btn="light" onclick="setTheme('light')">ライト</button>
         <button class="theme-btn" data-theme-btn="guide" onclick="setTheme('guide')">図鑑</button>
+        <button class="theme-btn" data-theme-btn="cards" onclick="setTheme('cards')">カード</button>
+        <button class="theme-btn" data-theme-btn="retro" onclick="setTheme('retro')">レトロ</button>
+        <button class="theme-btn" data-theme-btn="magazine" onclick="setTheme('magazine')">雑誌</button>
+        <button class="theme-btn" data-theme-btn="neon" onclick="setTheme('neon')">ネオン</button>
       </div>
     </div>
     <div class="search-area">
@@ -774,7 +899,7 @@
     // 状態管理（テーマは localStorage に保存）
     // ===================================================
     const THEME_KEY = 'lmfHelpTheme';
-    const THEMES = ['main', 'light', 'guide'];
+    const THEMES = ['main', 'light', 'guide', 'cards', 'retro', 'magazine', 'neon'];
     let currentTheme = 'main';
     try { currentTheme = localStorage.getItem(THEME_KEY) || 'main'; } catch (e) {}
     if (!THEMES.includes(currentTheme)) currentTheme = 'main';
