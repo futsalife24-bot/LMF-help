@@ -127,6 +127,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 12px;
       margin-bottom: 10px;
     }
 
@@ -135,6 +137,7 @@
       flex-direction: column;
       align-items: flex-start;
       gap: 2px;
+      min-width: 0;
     }
 
     :root {
@@ -158,6 +161,7 @@
 
     /* テーマ切替（メイン／ライト／図鑑） */
     .theme-switch {
+      margin-left: auto;
       display: flex;
       background: var(--bg-input);
       border: 1px solid var(--border-color);
@@ -180,6 +184,11 @@
     .theme-btn.active {
       background: var(--accent-gold);
       color: var(--on-accent);
+    }
+
+    @media (max-width: 480px) {
+      .header-title .logo { font-size: 15px; }
+      .theme-btn { padding: 6px 8px; font-size: 11px; }
     }
 
     /* ===== 表示タブ（すべて／お気に入り） ===== */
