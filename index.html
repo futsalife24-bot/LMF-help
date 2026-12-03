@@ -1,18 +1,22 @@
 <!DOCTYPE html>
-<html lang="ja" data-theme="light">
+<html lang="ja" data-theme="main">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LINEモンスターファーム ヘルプ検索</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&family=Shippori+Mincho+B1:wght@500;700;800&display=swap" rel="stylesheet">
+  <script>
+    // 保存済みテーマを描画前に適用（ちらつき防止）
+    try { document.documentElement.setAttribute('data-theme', localStorage.getItem('lmfHelpTheme') || 'main'); } catch (e) {}
+  </script>
   <style>
     /* ===== CSS変数 / テーマ管理 ===== */
     :root {
       --font-main: 'Zen Maru Gothic', 'Noto Sans JP', sans-serif;
 
-      /* ダークテーマ（デフォルト） */
+      /* メインテーマ（現行＝ゲーム画面と同じ構図・ダーク） */
       --bg-primary:    #1a1a2e;
       --bg-secondary:  #16213e;
       --bg-card:       #0f3460;
@@ -22,10 +26,11 @@
       --accent-gold:   #f5c518;
       --accent-gold2:  #e6a800;
       --accent-warm:   #d4a853;
+      --on-accent:     #1a1200;
 
       --text-primary:  #f0e6d3;
-      --text-secondary:#b8a898;
-      --text-muted:    #7a6e64;
+      --text-secondary:#cdbfab;
+      --text-muted:    #a08f7d;
 
       --tag-bg:        #1e3a5f;
       --tag-text:      #7ec8e3;
@@ -47,7 +52,7 @@
 
       --text-primary:  #3a2e1e;
       --text-secondary:#6b5740;
-      --text-muted:    #a08060;
+      --text-muted:    #8a6c4c;
 
       --tag-bg:        #fff0c0;
       --tag-text:      #7a5a00;
@@ -56,6 +61,34 @@
 
       --shadow:        0 2px 8px rgba(0,0,0,0.12);
       --shadow-card:   0 4px 16px rgba(0,0,0,0.1);
+    }
+
+    /* 図鑑テーマ（案1：公式ガイド／図鑑風） */
+    [data-theme="guide"] {
+      --font-main: 'Shippori Mincho B1', 'Noto Serif JP', 'Hiragino Mincho ProN', 'YuMincho', serif;
+
+      --bg-primary:    #f6efdd;
+      --bg-secondary:  #ece0c3;
+      --bg-card:       #fbf7ea;
+      --bg-input:      #fffdf4;
+      --border-color:  #c9ae7e;
+
+      --accent-gold:   #b03a2e;
+      --accent-gold2:  #8f2d22;
+      --accent-warm:   #a34d28;
+      --on-accent:     #fdf6e3;
+
+      --text-primary:  #2e241a;
+      --text-secondary:#57462f;
+      --text-muted:    #8d7554;
+
+      --tag-bg:        #f0dcbb;
+      --tag-text:      #8a3324;
+
+      --logo-color:    #b03a2e;
+
+      --shadow:        0 2px 8px rgba(90,60,20,0.15);
+      --shadow-card:   0 4px 16px rgba(90,60,20,0.12);
     }
 
     /* ===== リセット & ベース ===== */
@@ -82,7 +115,7 @@
 
     .back-link {
       display: inline-block;
-      font-size: 11px;
+      font-size: 12px;
       color: var(--accent-warm);
       text-decoration: none;
       margin-bottom: 8px;
@@ -109,7 +142,7 @@
     }
 
     .header-title .logo {
-      font-size: 16px;
+      font-size: 17px;
       font-weight: 700;
       color: var(--logo-color);
       letter-spacing: 0.03em;
@@ -117,30 +150,36 @@
     }
 
     .header-title .last-updated {
-      font-size: 11px;
+      font-size: 12px;
       color: var(--accent-warm);
       font-weight: 400;
       white-space: nowrap;
     }
 
-    /* テーマ切替ボタン */
-    .theme-toggle {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 50%;
-      width: 34px;
-      height: 34px;
-      color: var(--text-secondary);
-      font-size: 16px;
-      cursor: pointer;
-      transition: all 0.2s;
+    /* テーマ切替（メイン／ライト／図鑑） */
+    .theme-switch {
       display: flex;
-      align-items: center;
-      justify-content: center;
+      background: var(--bg-input);
+      border: 1px solid var(--border-color);
+      border-radius: 999px;
+      overflow: hidden;
       flex-shrink: 0;
     }
-    .theme-toggle:hover {
-      border-color: var(--accent-gold);
+    .theme-btn {
+      background: none;
+      border: none;
+      padding: 7px 10px;
+      font-family: var(--font-main);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+      white-space: nowrap;
+    }
+    .theme-btn.active {
+      background: var(--accent-gold);
+      color: var(--on-accent);
     }
 
     /* ===== 表示タブ（すべて／お気に入り） ===== */
@@ -151,9 +190,9 @@
     }
     .view-tab {
       flex: 1;
-      padding: 8px 10px;
+      padding: 10px 10px;
       font-family: inherit;
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 700;
       color: var(--text-secondary);
       background: var(--bg-input);
@@ -171,9 +210,9 @@
     .fav-btn {
       background: none;
       border: none;
-      font-size: 15px;
+      font-size: 18px;
       line-height: 1;
-      padding: 4px 2px;
+      padding: 6px 4px;
       cursor: pointer;
       flex-shrink: 0;
     }
@@ -204,10 +243,10 @@
       background: var(--bg-input);
       border: 1.5px solid var(--border-color);
       border-radius: var(--radius-md);
-      padding: 10px 40px 10px 36px;
+      padding: 12px 40px 12px 36px;
       color: var(--text-primary);
       font-family: var(--font-main);
-      font-size: 14px;
+      font-size: 16px;
       transition: border-color 0.2s;
       outline: none;
     }
@@ -236,7 +275,7 @@
     }
 
     .search-mode-label {
-      font-size: 11px;
+      font-size: 12px;
       color: var(--text-muted);
     }
 
@@ -250,7 +289,7 @@
     .mode-btn {
       background: none;
       border: none;
-      padding: 4px 12px;
+      padding: 6px 12px;
       font-family: var(--font-main);
       font-size: 12px;
       font-weight: 700;
@@ -260,7 +299,7 @@
     }
     .mode-btn.active {
       background: var(--accent-gold);
-      color: #1a1200;
+      color: var(--on-accent);
     }
     .mode-btn:not(.active):hover {
       color: var(--text-primary);
@@ -275,9 +314,9 @@
 
     /* 件数表示 */
     .result-info {
-      font-size: 11px;
+      font-size: 13px;
       color: var(--text-muted);
-      padding: 4px 4px;
+      padding: 6px 4px;
       min-height: 20px;
     }
     .result-info span { color: var(--accent-warm); font-weight: 700; }
@@ -292,11 +331,11 @@
       display: flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 10px;
+      padding: 10px 12px;
       background: var(--bg-secondary);
       border-left: 3px solid var(--accent-gold);
       border-radius: var(--radius-sm);
-      font-size: 12px;
+      font-size: 14px;
       font-weight: 700;
       color: var(--logo-color);
       letter-spacing: 0.03em;
@@ -323,7 +362,7 @@
     .category-badge {
       background: var(--tag-bg);
       color: var(--tag-text);
-      font-size: 10px;
+      font-size: 11px;
       font-weight: 700;
       padding: 1px 6px;
       border-radius: 8px;
@@ -353,7 +392,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 6px 10px;
+      padding: 10px 12px;
       cursor: pointer;
       user-select: none;
       gap: 6px;
@@ -361,7 +400,7 @@
     .sub-category-header:active { opacity: 0.7; }
 
     .sub-category-name {
-      font-size: 12px;
+      font-size: 14px;
       font-weight: 700;
       color: var(--accent-warm);
       flex: 1;
@@ -379,10 +418,10 @@
 
     /* 説明文（アコーディオン） */
     .sub-category-desc {
-      font-size: 11px;
+      font-size: 15px;
       color: var(--text-secondary);
-      line-height: 1.6;
-      padding: 0 10px;
+      line-height: 1.85;
+      padding: 0 12px;
       max-height: 0;
       overflow: hidden;
       transition: max-height 0.25s ease, padding 0.25s ease;
@@ -391,7 +430,7 @@
     }
     .sub-category-item.open .sub-category-desc {
       max-height: 3000px;
-      padding: 0 10px 8px;
+      padding: 0 12px 12px;
     }
 
     /* ===== 検索ハイライト ===== */
@@ -417,7 +456,7 @@
       bottom: 20px;
       right: 16px;
       background: var(--accent-gold);
-      color: #1a1200;
+      color: var(--on-accent);
       border: none;
       border-radius: 28px;
       padding: 12px 18px;
@@ -449,9 +488,11 @@
           <div class="logo">💡 LINEモンスターファーム ヘルプ検索</div>
           <div class="last-updated" id="lastUpdated"></div>
       </div>
-      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">
-        <span id="themeIcon">🌙</span>
-      </button>
+      <div class="theme-switch" role="group" aria-label="テーマ切替">
+        <button class="theme-btn" data-theme-btn="main" onclick="setTheme('main')">メイン</button>
+        <button class="theme-btn" data-theme-btn="light" onclick="setTheme('light')">ライト</button>
+        <button class="theme-btn" data-theme-btn="guide" onclick="setTheme('guide')">図鑑</button>
+      </div>
     </div>
     <div class="search-area">
       <div class="search-input-wrap">
@@ -721,9 +762,13 @@
     ];
 
     // ===================================================
-    // 状態管理
+    // 状態管理（テーマは localStorage に保存）
     // ===================================================
-    let currentTheme = 'light';
+    const THEME_KEY = 'lmfHelpTheme';
+    const THEMES = ['main', 'light', 'guide'];
+    let currentTheme = 'main';
+    try { currentTheme = localStorage.getItem(THEME_KEY) || 'main'; } catch (e) {}
+    if (!THEMES.includes(currentTheme)) currentTheme = 'main';
 
     // ===================================================
     // お気に入り（localStorageに保存）
@@ -770,13 +815,18 @@
     document.getElementById('lastUpdated').innerHTML = '最終更新: 2026/12/03<br>最終チェック: 2026/12/03';
 
     // ===================================================
-    // テーマ切替
+    // テーマ切替（メイン／ライト／図鑑）
     // ===================================================
-    function toggleTheme() {
-      currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', currentTheme);
-      document.getElementById('themeIcon').textContent = currentTheme === 'dark' ? '☀️' : '🌙';
+    function setTheme(theme) {
+      if (!THEMES.includes(theme)) theme = 'main';
+      currentTheme = theme;
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+      document.querySelectorAll('[data-theme-btn]').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-theme-btn') === theme);
+      });
     }
+    setTheme(currentTheme);
 
     // ===================================================
     // 検索処理（AND固定）
